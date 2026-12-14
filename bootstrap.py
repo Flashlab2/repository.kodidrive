@@ -1,9 +1,11 @@
-from pathlib import Path
+"""Reuse the installed bootstrap package, creating it only if absent."""
 import zipfile
-from publish import publish
-root=Path(__file__).resolve().parent
-out=root/"zips/repository.kodidrive/repository.kodidrive-0.0.1.zip"
-out.parent.mkdir(parents=True,exist_ok=True)
-with zipfile.ZipFile(out,"w",zipfile.ZIP_DEFLATED) as z:
-    z.write(root/"repository.kodidrive/addon.xml","repository.kodidrive/addon.xml")
+from publish import ROOT, REPO, publish
+
+out = ROOT/"zips"/REPO/f"{REPO}-0.0.1.zip"
+if not out.exists():
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(out, "x") as archive:
+        archive.writestr(zipfile.ZipInfo(f"{REPO}/addon.xml"),
+                         (ROOT/REPO/"addon.xml").read_bytes(), zipfile.ZIP_DEFLATED)
 publish([out])

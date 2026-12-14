@@ -1,5 +1,9 @@
 # Kodi Drive Repository
 
-Public distribution repository. No skin builds published yet.
+Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
 
-Run `python bootstrap.py` to generate the repository ZIP and index. Run `python publish.py path/to/skin.zip` after validation. Commit generated zips, addons.xml and addons.xml.md5 together. Install the repository ZIP once in Kodi. Automated cross-repository publishing is not configured yet.
+Version 0.0.1 targets the Kodi 21.2 Omega GUI API. Test on the phone first and only while parked. Allow the confirmation to expire if unusable. To switch back, choose Interface settings → Skin → Skin → Estuary. After switching displays try Reload skin, then restart Kodi if dimensions are stale.
+
+Derived from [Estuary 21.2-Omega](https://github.com/xbmc/xbmc/tree/21.2-Omega/addons/skin.estuary) by phil65 and Ichabod Fletchman. The ZIP includes the editable skin XML, media, changes and notices. Estuary code is GPL v2 and artwork CC BY-SA 4.0. Font notices are in fonts/.
+
+Maintainers run `python3 bootstrap.py` to verify the bootstrap and refresh the index, or `python3 publish.py path/to/skin.kodi.drive-X.Y.Z.zip` after build validation. Commit ZIP, index and exact-byte MD5 together. Keep existing versions immutable. Kodi checks for index changes and compares add-on versions independently. No repository version bump is needed for a new skin.
