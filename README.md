@@ -2,7 +2,7 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
 
-Version 0.0.3 fixes the labels for the corner guides at 0 (grey), 24 (amber), 48 (mint) and 64 (blue) design units. Check the physical corners for clipping. It targets the Kodi 21.2 Omega GUI API. Test on the phone first and only while parked. Allow the confirmation to expire if unusable. To switch back, choose Interface settings → Skin → Skin → Estuary. After switching displays try Reload skin, then restart Kodi if dimensions are stale.
+Version 0.0.4 adds Invoertest. Tap Testknop, then try the dial while parked. Sluiten or Back exits. Only Kodi actions reaching the open dialog are visible. The bundled Python script stores and sends no data. Check the corner guides at 0 (grey), 24 (amber), 48 (mint) and 64 (blue) design units. Check the physical corners for clipping. It targets the Kodi 21.2 Omega GUI API. Test on the phone first and only while parked. Allow the confirmation to expire if unusable. To switch back, choose Interface / Skin → Skin → Skin → Estuary. After switching displays try Reload skin, then restart Kodi if dimensions are stale.
 
 Derived from [Estuary 21.2-Omega](https://github.com/xbmc/xbmc/tree/21.2-Omega/addons/skin.estuary) by phil65 and Ichabod Fletchman. The ZIP includes the editable skin XML, media, changes and notices. Estuary code is GPL v2 and artwork CC BY-SA 4.0. Font notices are in fonts/.
 
