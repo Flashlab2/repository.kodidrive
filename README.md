@@ -2,7 +2,9 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
 
-Version 0.0.8 adds Home → Artwork for a separate metadata and image test. Cycle titles with Vorige and Volgende. Use Volgende aflevering for JellyCon Next Up. Each image caption identifies the supplied Kodi key. Ontbreekt means no reference was supplied. Actual rendering requires a device test. For playback choose Kijk verder.
+Version 0.0.9 adds an optional Retrospect NPO Start trial. Open Kijk verder → NPO Start and choose your profile for this Kodi session. Use the same button to disconnect. Entries marked map open folders. Resume support is unverified.
+
+The skin includes Home → Artwork for a separate metadata and image test. Cycle titles with Vorige and Volgende. Use Volgende aflevering for JellyCon Next Up. Each image caption identifies the supplied Kodi key. Ontbreekt means no reference was supplied. Actual rendering requires a device test. For playback choose Kijk verder.
 
 Kijk verder shows provider timings and displays results as they arrive. JellyCon titles and IDs may be reused for 45 seconds in Kodi Home memory scoped to the current Kodi profile, Jellyfin server and user. Other local Kodi add-ons can access Home properties. Disney+ reloads each time. The hub includes Volgende aflevering for JellyCon Next Up. Kijk verder retries separate movie and episode lists if JellyCon Resume yields no recognized playback links. Disney+ stays in Kijk verder. Sign in through JellyCon and SlyGuy Disney+ and enable Disney+ Sync Playback. Tap the active Kijk verder tab after loading to refresh both providers. The hub asks both installed add-ons for their lists and hands playback back to them. Results alternate by source when available together. Resume behavior depends on the add-ons. This is a device test.
 
