@@ -2,6 +2,8 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
 
+Version 0.0.11 adds Beheer for source selection, video folders and refresh settings. Select your NPO Start profile again in Kijk verder. Supported title lists and item identifiers are cached locally per Kodi profile for up to 24 hours. Use Beheer → Cache wissen to clear them. Disney+ and custom folders load live. Generic folder playback and resume depend on the add-on.
+
 Version 0.0.10 requests automatic resume from Kodi’s local bookmark for NPO Start playback. The same Kodi profile and Retrospect link are required. No cross-device synchronization is provided.
 
 Kodi Drive includes an optional Retrospect NPO Start trial. Open Kijk verder → NPO Start and choose your profile for this Kodi session. Use the same button to disconnect. Entries marked map open folders. Resume support is unverified.
