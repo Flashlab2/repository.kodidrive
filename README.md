@@ -2,7 +2,9 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
 
-Version 0.0.9 adds an optional Retrospect NPO Start trial. Open Kijk verder → NPO Start and choose your profile for this Kodi session. Use the same button to disconnect. Entries marked map open folders. Resume support is unverified.
+Version 0.0.10 requests automatic resume from Kodi’s local bookmark for NPO Start playback. The same Kodi profile and Retrospect link are required. No cross-device synchronization is provided.
+
+Kodi Drive includes an optional Retrospect NPO Start trial. Open Kijk verder → NPO Start and choose your profile for this Kodi session. Use the same button to disconnect. Entries marked map open folders. Resume support is unverified.
 
 The skin includes Home → Artwork for a separate metadata and image test. Cycle titles with Vorige and Volgende. Use Volgende aflevering for JellyCon Next Up. Each image caption identifies the supplied Kodi key. Ontbreekt means no reference was supplied. Actual rendering requires a device test. For playback choose Kijk verder.
 
