@@ -2,6 +2,8 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
 
+Version 0.0.14 adds a native Invoertest with Test A/B/C, a Python comparison and Logboek. Test while parked. Session history records Kodi focus, selections and actions delivered to the Python test. It cannot identify raw vehicle inputs.
+
 Version 0.0.13 loads Artwork sources one at a time and cancels pending requests when closing. A running add-on request can still finish. Please try Sluiten and Back while Artwork is loading.
 
 Version 0.0.12 changes how Kijk verder, Artwork and Invoertest close and pauses new scheduled requests during modal dialogs. Please test closing while loading and reopening on Android.
