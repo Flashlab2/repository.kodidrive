@@ -2,6 +2,8 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → ParkView.
 
+Version 0.2.2 lets you drag through multiple cards and reverse direction without lifting your finger. ParkView hides the previous Home screen while open. Test while parked.
+
 Version 0.2.1 adds slow single-finger drag recognition and circular rows. Test horizontal and vertical movements while parked.
 
 Version 0.2.0 renames the skin ParkView while preserving its Kodi ID. Open ParkView for the category dashboard. Use the arrow buttons if gestures are unavailable. Tap the time limit to show videos that fit. Provider rows depend on enabled add-ons and their menus. Back returns to the previous home with Settings and Calibration. Test while parked.
