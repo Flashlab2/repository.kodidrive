@@ -2,6 +2,8 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → ParkView.
 
+Version 0.2.5 moves the entire card row together and checks for touch input more frequently. Test while parked.
+
 Version 0.2.4 reuses card artwork while scrolling and adjusts frame timing and deceleration. Test while parked.
 
 Version 0.2.3 adds speed-dependent horizontal scrolling after release. Drag again to interrupt it. Test while parked.
