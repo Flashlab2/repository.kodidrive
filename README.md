@@ -1,6 +1,8 @@
 # Kodi Drive Repository
 
-Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive Calibration.
+Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → Kodi Drive.
+
+Version 0.1.0 adds the first graphical home and landscape viewing shelf. Update the existing skin. Calibration and Settings remain on Home. More opens installed video add-ons. If cached titles have no artwork, use Refresh. Use while parked.
 
 Version 0.0.15 adds Beheer → Diensten testen for installed HBO Max, Netflix, YouTube and F1 TV add-ons. Sign-in and playback depend on each provider. F1 TV is launch-only here. The jimmiepsj fork stores credentials in its settings. No third-party add-ons are bundled.
 Version 0.0.14 adds a native Invoertest with Test A/B/C, a Python comparison and Logboek. Test while parked. Session history records Kodi focus, selections and actions delivered to the Python test. It cannot identify raw vehicle inputs.
