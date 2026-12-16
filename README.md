@@ -2,6 +2,8 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → ParkView.
 
+Version 0.2.8 replaces the old Home menu with ParkView. Calibration → Home returns to the dashboard. Back stays at the root. NPO profile selection is under Beheer.
+
 Version 0.2.7 aligns title logos with provider badges and limits their width while preserving aspect ratios.
 
 Version 0.2.6 keeps neighbouring cards visible at the edges during dragging, reversal and settling. Test while parked.
