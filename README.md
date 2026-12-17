@@ -2,6 +2,8 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → ParkView.
 
+Version 0.3.1 adds nine redesigned ribbons and matching progress bars. HBO uses white for contrast.
+
 Version 0.3.0 brings brushed graphite Home, provider ribbons, finite carousels and a profile-local session cache. Find services, management, calibration and refresh under the gear. Restart Kodi once after upgrading from 0.2.x. Test while parked.
 
 Version 0.2.8 replaces the old Home menu with ParkView. Calibration → Home returns to the dashboard. Back stays at the root. NPO profile selection is under Beheer.
