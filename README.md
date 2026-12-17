@@ -2,7 +2,7 @@
 
 Install the [repository ZIP](https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/repository.kodidrive/repository.kodidrive-0.0.1.zip) once. Refresh repositories in Kodi, then choose Install from repository → Kodi Drive Repository → Look and feel → Skin → ParkView.
 
-Version 0.3.5.2 softens ribbon highlights, separates the shelves, hard-disables overlay logos and marks the active art key in the Artwork test. Fully exit and restart Kodi after updating. Version 0.3.5.1 preserves provider thumbnails, removes separate title logos, tightens the 16:9 shelf layout and clarifies ribbon folds. Restart Kodi after updating. Version 0.3.3 fixes preview borders, masks card corners and prefers clean backdrops behind logos. Open weather settings from Home if weather is missing. Restart Kodi after updating.
+Version 0.3.6 introduces layered optical glass, equal vertical shelf spacing and HBO Max background-first artwork when available. Fully exit and restart Kodi after updating. Version 0.3.5.2 softens ribbon highlights, separates the shelves, hard-disables overlay logos and marks the active art key in the Artwork test. Fully exit and restart Kodi after updating. Version 0.3.5.1 preserves provider thumbnails, removes separate title logos, tightens the 16:9 shelf layout and clarifies ribbon folds. Restart Kodi after updating. Version 0.3.3 fixes preview borders, masks card corners and prefers clean backdrops behind logos. Open weather settings from Home if weather is missing. Restart Kodi after updating.
 
 Version 0.3.2 adds glass frames, dynamic row headings, adjacent row previews and the Kodi weather location. Restart Kodi once after updating.
 
