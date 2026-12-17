@@ -27,7 +27,7 @@ def inspect(path):
         addon = ET.fromstring(data)
         version = addon.attrib["version"]
         if (addon.tag != "addon" or addon.get("id") != ident or
-                not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version) or
+                not re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", version) or
                 path.name != f"{ident}-{version}.zip"):
             raise ValueError(f"{path}: manifest mismatch")
         if ident == REPO:
