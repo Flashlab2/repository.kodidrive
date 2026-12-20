@@ -2,7 +2,7 @@
 <addons><addon id="repository.kodidrive" name="Kodi Drive Repository" version="0.0.1" provider-name="Flashlab2">
 <extension point="xbmc.addon.repository" name="Kodi Drive Repository"><dir><info compressed="false">https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/addons.xml</info><checksum>https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/addons.xml.md5</checksum><datadir zip="true">https://raw.githubusercontent.com/Flashlab2/repository.kodidrive/main/zips/</datadir></dir></extension>
 <extension point="xbmc.addon.metadata"><summary lang="en_GB">Kodi Drive update repository</summary><platform>all</platform></extension>
-</addon><addon id="skin.kodi.drive" version="0.3.24" name="ParkView" provider-name="Flashlab2, phil65, Ichabod Fletchman">
+</addon><addon id="skin.kodi.drive" version="0.3.25" name="ParkView" provider-name="Flashlab2, phil65, Ichabod Fletchman">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
     <import addon="xbmc.python" version="3.0.0" />
